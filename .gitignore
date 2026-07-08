@@ -1,0 +1,15 @@
+# Build artifacts
+graphify-out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Environment (if any)
+.env
+.env.*
